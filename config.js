@@ -90,7 +90,7 @@ window.CONFIG = {
     title: "지훈 ♥ 서연 결혼합니다",
     description:
       "2027년 11월 21일 일요일 오후 1시, 서울신라호텔 다이너스티홀",
-    image: "https://picsum.photos/seed/main/800/1200",
+    image: "https://marry-our-day.netlify.app/images/main.jpg",
   },
 
   // https://developers.kakao.com > 내 애플리케이션 > 앱 키 > JavaScript 키

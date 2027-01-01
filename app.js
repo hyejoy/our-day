@@ -174,7 +174,7 @@ $('kakaoBtn').onclick = () => {
   const link = { mobileWebUrl: location.href, webUrl: location.href };
   Kakao.Share.sendDefault({
     objectType: 'feed',
-    content: { title: C.share.title, description: C.share.description, imageUrl: C.share.image, imageWidth: 800, imageHeight: 1200, link },
+    content: { title: C.share.title, description: C.share.description, imageUrl: C.share.image, imageWidth: 700, imageHeight: 955, link },
     buttons: [{ title: '청첩장 보기', link }],
   });
 };
